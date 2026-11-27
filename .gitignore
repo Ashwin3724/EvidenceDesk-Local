@@ -1,0 +1,13 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/*.sqlite3*
+data/model_cache/
+*.egg-info/
+
+# Generated from included .b64 files
+/docs/screenshot.png
+/tests/fixtures/guide.docx
+/tests/fixtures/guide.pdf
