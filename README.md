@@ -4,8 +4,7 @@ A local document Q&A tool: add your own file, ask a question, and inspect the pa
 
 > **Private by default:** Extractive mode and keyword search run on your computer. If you enable OpenAI or Gemini, your question and retrieved passages are sent to that provider. Always review the evidence—retrieval and AI answers can be wrong.
 
-![EvidenceDesk local document Q&A interface](docs/screenshot.png)
-
+Preview image is included in encoded form; run `python restore_assets.py` to restore `docs/screenshot.png` locally.
 ## Quick start: one command
 
 1. Install **Python 3.11, 3.12, or 3.13** from [python.org](https://www.python.org/downloads/). On Windows, enable **Add Python to PATH** during installation.
