@@ -137,6 +137,3 @@ This is a single-user local demo, not a production or multi-user service. It bin
 
 Project code: MIT (`LICENSE`). FastEmbed, the BGE model, Python dependencies, and AI providers have their own licenses and terms. No fixed FastAPI documentation corpus is bundled or required.
 
-## Interview study guide
-
-A beginner-friendly project and interview guide is included at `docs/INTERVIEW_STUDY_GUIDE.txt`. It can also be uploaded to NotebookLM; do not upload secrets or sensitive documents.
